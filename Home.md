@@ -4,9 +4,6 @@ Ciao Amedeo :D ho scoperto che si può realizzare una wiki su github e credo che
 ## Aprire un File
 
 ##Chiudere un file
-Si utilizza il metodo **close**
-
-`Myfile.close`
 
 ## Leggere un File
 Si usano 2 metodi:
