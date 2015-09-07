@@ -1,1 +1,1 @@
-:+1:  We love WIKI :+1: 
+:heart: We love WIKI :heart: 
