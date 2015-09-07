@@ -5,5 +5,4 @@ Ciao Amedeo :D ho scoperto che si può realizzare una wiki su github e credo che
 
 ### [Chiudere un file](https://github.com/ncvescera/Progetto-PythonRaiders/wiki/Chiudere-un-File)
 
-### Leggere un File
-
+### [Leggere un File](https://github.com/ncvescera/Progetto-PythonRaiders/wiki/Leggere-un-File)
