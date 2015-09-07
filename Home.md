@@ -1,15 +1,11 @@
 # Wiki
 Ciao Amedeo :D ho scoperto che si può realizzare una wiki su github e credo che sia una cosa buona e giusta perciò iniziamo da come leggere da file.
 
-## Aprire un File
+### Aprire un File
 
-##Chiudere un file
+### Chiudere un file
 
-## Leggere un File
-Si usano 2 metodi:
-* **read()** che legge il contenuto dell'intero file
-* **readline()** che legge una singola riga
+### Leggere un File
 
-`user = Myfile.readline()`
 
 
