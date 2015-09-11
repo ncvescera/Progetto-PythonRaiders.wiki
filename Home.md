@@ -1,4 +1,4 @@
-# Wiki
-Ciao Amedeo :D ho scoperto che si può realizzare una wiki su github e credo che sia una cosa buona e giusta perciò iniziamo da come leggere da file.
+# Il Progetto
+Realizzare uno script python che si interfaccia con un server, tramite la libreria Psycopg2, per estrarre e formattare in CSV e GeoJson determinati dati.
 
-Qui forse dovremmo scrivere ciò che dobbiamo fare ma non ne sono molto sicuro :smile: 
+# Allhu Akbar 
